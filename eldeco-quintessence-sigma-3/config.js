@@ -15,6 +15,7 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
 window.PROJECT_ID = "3528542";
+window.PROJECT_SLUG = "eldeco-quintessence-sigma-3";
 window.PROJECT_NAME = "Eldeco Quintessence";
 window.PROJECT_SHORT_NAME = "Eldeco Quintessence";
 window.DEVELOPER_NAME = "Eldeco Group";
@@ -55,7 +56,7 @@ window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 // ===============================================================
 // 3. Domain & URLs 
 // ===============================================================
-window.DOMAIN_NAME = "https://eldecoquintessence.co.in";
+window.DOMAIN_NAME = "https://noidaluxuryresidences.co.in/eldeco-quintessence-sigma-3";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 

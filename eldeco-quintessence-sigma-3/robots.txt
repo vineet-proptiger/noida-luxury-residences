@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eldecoquintessence.co.in/sitemap.xml
+Sitemap: https://noidaluxuryresidences.co.in/eldeco-quintessence-sigma-3/sitemap.xml

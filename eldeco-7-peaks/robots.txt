@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eldeco7peaksresidences.co.in/sitemap.xml
+Sitemap: https://noidaluxuryresidences.co.in/eldeco-7-peaks/sitemap.xml

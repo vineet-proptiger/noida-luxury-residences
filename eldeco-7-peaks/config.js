@@ -17,6 +17,7 @@ window.THEME_COLORS = {
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
 window.PROJECT_ID = "3528302";
+window.PROJECT_SLUG = "eldeco-7-peaks";
 window.PROJECT_NAME = "Eldeco 7 Peaks Residences";
 window.PROJECT_SHORT_NAME = "Eldeco 7 Peaks Residences";
 window.DEVELOPER_NAME = "Eldeco Group";
@@ -52,7 +53,7 @@ window.PROPTIGER_URL = "https://www.proptiger.com/data/v1/entity/enquiry";
 // ===============================================================
 // 3. Domain & URLs (Change only DOMAIN_NAME - automatically applies everywhere)
 // ===============================================================
-window.DOMAIN_NAME = "https://eldeco7peaksresidences.co.in";
+window.DOMAIN_NAME = "https://noidaluxuryresidences.co.in/eldeco-7-peaks";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 
