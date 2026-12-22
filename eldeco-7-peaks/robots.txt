@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eldeco7peaksresidences.co.in/sitemap.xml
