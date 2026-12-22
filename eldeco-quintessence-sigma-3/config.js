@@ -19,8 +19,8 @@ window.PROJECT_NAME = "Eldeco Quintessence";
 window.PROJECT_SHORT_NAME = "Eldeco Quintessence";
 window.DEVELOPER_NAME = "Eldeco Group";
 window.CITY_ID = "1";
-window.CITY_DISPLAY = "Greater Noida"; 
-window.CITY_SLUG = "greater-noida";
+window.CITY_DISPLAY = "Noida"; 
+window.CITY_SLUG = "noida";
 window.PROJECT_LOCATION = "Sector Sigma 3, Greater Noida";
 window.PROJECT_PRICE = "₹ 1.89 Cr*";
 window.PROJECT_CONFIG = "3 & 4 BHK Apartments";
@@ -46,7 +46,7 @@ window.UNIT_3_PRICE = "On Request";
 window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3224.881336458656!2d77.54492139678958!3d28.44681740000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cc1250976b809%3A0xe1d6ca0954cd3b8f!2sEldeco%20Quintessence!5e1!3m2!1sen!2sin!4v1797837445561!5m2!1sen!2sin";
 window.MAP_LABEL = "Sector Sigma 3, Greater Noida";
 
-window.SHEET_NAME = "Mumbai";
+window.SHEET_NAME = "Noida";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
