@@ -25,8 +25,8 @@ window.CITY_SLUG = "noida";
 window.PROJECT_LOCATION = "Sector Sigma 3, Greater Noida";
 window.PROJECT_PRICE = "₹ 1.89 Cr*";
 window.PROJECT_CONFIG = "3 & 4 BHK Apartments";
-window.PROJECT_STATUS = "Pre Launch";
-window.RERA_NO = "Coming Soon";
+window.PROJECT_STATUS = "New Launch";
+window.RERA_NO = "UPRERAPRJ619565/12/2026";
 
 // Unit Configurations (Pricing & Floor Plans)
 window.UNIT_1_TYPE = "3 BHK + 2T";
